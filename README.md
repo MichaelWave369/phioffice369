@@ -62,6 +62,8 @@ The Suite screen links to three separate, local-session tools: [DataMosaic](apps
 
 These tools open in new tabs and keep their own in-memory state and explicit manual backups. They do not access, change or share office documents, files, storage, calendar services or other tools. No automatic data import, formula evaluation, diagram execution, calendar writes/sync, scheduling or inferred accessibility claim. They do not change the existing readiness of PhiMap/PhiFlow. Standalone downloaded tool files run offline; the existing PhiOffice service worker does not pre-cache these separate tool paths. The original licenses and test suites are retained.
 
+PhiVault also links to [FileNameClinic](apps/web/public/workbenches/filenameclinic/index.html), a separate local typed-name dry-run for invented same-directory ASCII basenames. It reports modeled collision, occupancy and cycle warnings only; unentered occupancy is unknown. It has no file picker, scan, rename, filesystem access, script generation, shared storage or automatic handoff. Its manual CSV and pasted JSON backups contain only entered plans. Existing browser artifact title rename remains independent. The original MIT files and standalone tests are retained; this static companion is also outside the app-shell pre-cache.
+
 ## Core idea
 
 Build once. Transform ethically. Work sovereign.

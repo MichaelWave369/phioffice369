@@ -405,6 +405,16 @@ export default function App() {
                 <AppCard key={app.name} app={app} isSelected={false} />)}</div>
             </details>
           )}
+          <section className="panel" aria-label="Independent manual companion workbenches">
+            <p className="eyebrow">Manual companion workbenches</p>
+            <h2>Inspect before adding anything to your office files</h2>
+            <p className="note">Separate local-session tools, not native editors or automated integrations. They open in new tabs and do not access, change, or share any PhiOffice document, grid, vault, project, or calendar.</p>
+            <ul>
+              <li><a href={import.meta.env.BASE_URL + 'workbenches/datamosaic/index.html'} target="_blank" rel="noopener noreferrer">DataMosaic (PhiGrid companion)</a> - inspect bounded CSV blanks, distinct values and numeric subsets without evaluating formulas.</li>
+              <li><a href={import.meta.env.BASE_URL + 'workbenches/diagramspeak/index.html'} target="_blank" rel="noopener noreferrer">DiagramSpeak (PhiMap planning companion)</a> - describe small user-entered graphs in structured text, not diagram execution or automatic interpretation.</li>
+              <li><a href={import.meta.env.BASE_URL + 'workbenches/calendarlens/index.html'} target="_blank" rel="noopener noreferrer">CalendarLens (PhiFlow planning companion)</a> - inspect a narrow finite ICS subset; no calendar sync, writes, invitations, or scheduling.</li>
+            </ul>
+          </section>
           <EcosystemConnections />
         </section>
       )}

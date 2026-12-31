@@ -56,6 +56,12 @@ npm run build
 
 Dependency notes live in [`docs/dependency-policy.md`](docs/dependency-policy.md). The repo now uses a committed `package-lock.json`, CI installs with `npm ci --no-audit`, and dependency policy tests prevent `latest` and `workspace:*` from sneaking back into the prototype.
 
+## Independent manual companion workbenches
+
+The Suite screen links to three separate, local-session tools: [DataMosaic](apps/web/public/workbenches/datamosaic/index.html) for bounded CSV inspection beside PhiGrid; [DiagramSpeak](apps/web/public/workbenches/diagramspeak/index.html) for structured user-entered graph descriptions beside the planned PhiMap; and [CalendarLens](apps/web/public/workbenches/calendarlens/index.html) for narrow finite ICS inspection beside the planned PhiFlow.
+
+These tools open in new tabs and keep their own in-memory state and explicit manual backups. They do not access, change or share office documents, files, storage, calendar services or other tools. No automatic data import, formula evaluation, diagram execution, calendar writes/sync, scheduling or inferred accessibility claim. They do not change the existing readiness of PhiMap/PhiFlow. Standalone downloaded tool files run offline; the existing PhiOffice service worker does not pre-cache these separate tool paths. The original licenses and test suites are retained.
+
 ## Core idea
 
 Build once. Transform ethically. Work sovereign.

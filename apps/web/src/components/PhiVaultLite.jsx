@@ -672,6 +672,7 @@ export default function PhiVaultLite({ onOpenFile, onFilesChanged }) {
           <p className="eyebrow">PhiVault-lite</p>
           <h2>Local project continuity</h2>
           <p>Find, organize, and back up the files saved in this browser.</p>
+          <p><a href={import.meta.env.BASE_URL + 'workbenches/filenameclinic/index.html'} target="_blank" rel="noopener noreferrer">FileNameClinic (manual name-plan companion)</a> - type invented basename pairs to inspect modeled collisions and cycles. No file selection, scan, rename, storage or automatic handoff; existing title rename stays separate.</p>
           <p className="vault-status" role="status">{status}</p>
           {importErrors.length > 0 && <ul>{importErrors.slice(0, 4).map((error) => <li key={error}>{error}</li>)}</ul>}
           {copyStatus && <p className="vault-copy-status">{copyStatus}</p>}
